@@ -1,5 +1,5 @@
 ## このアプリについて
-[Animelist](https://apps.apple.com)はアニメをリストで管理できるアプリです。  
+[Animelist](https://apps.apple.com)はアニメをリストで整理できるアプリです。  
 
 ## ページ一覧
 * [[基本操作]]  
